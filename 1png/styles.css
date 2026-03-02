@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+form {
+    max-width: 980px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.form-group label {
+    display: inline-block;
+    width: 80px;
+    font-weight: normal;
+}
+
+.form-group input {
+    padding: 4px 6px;
+    border: 1px solid #a0a0a0;
+    font-size: 14px;
+    width: 200px;
+}
+
+fieldset {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #000000;
+}
+
+legend {
+    padding: 0 5px;
+    font-weight: normal;
+}
+
+.checkbox-group {
+    margin-bottom: 8px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.radio-section {
+    margin: 25px 0;
+}
+
+.section-title {
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.radio-group {
+    margin-bottom: 8px;
+    margin-left: 20px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    padding: 4px 12px;
+    background-color: #f0f0f0;
+    border: 1px solid #a0a0a0;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #e0e0e0;
+}
